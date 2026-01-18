@@ -1,0 +1,42 @@
+# =========================
+# Model weights / parameters
+# =========================
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# TensorFlow / Keras
+*.h5
+*.hdf5
+*.pb
+saved_model/
+
+# JAX / Flax
+*.msgpack
+
+# Stable-Baselines / RL checkpoints
+*.zip
+
+# General checkpoints and models
+checkpoints/
+checkpoint/
+models/
+model/
+weights/
+runs/
+logs/
+
+# Experiment tracking
+wandb/
+mlruns/
+lightning_logs/
+
+# NumPy saved arrays (often used for params)
+*.npy
+*.npz
+models/
+*.zip
+logs/
+*.csv
