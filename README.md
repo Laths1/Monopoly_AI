@@ -18,36 +18,6 @@ Key Features
 
 ------------------------------------------------------------------
 
-Repository Structure
-
-.
-|-- monopoly_env
-|   |-- monopoly_env.py        Main Gymnasium environment
-|   |-- board.py               Board layout and square definitions
-|   |-- property.py            Property, Railway, and Utility classes
-|   |-- player.py              Player state and asset management
-|   |-- trade.py               Trade proposal and resolution logic
-|   |-- auction.py             Auction mechanics and bidding heuristics
-|   |-- rewards.py             Reward definitions and constants
-|   |-- utils.py               Helper functions and normalisation utilities
-|   |-- __init__.py
-|
-|-- training
-|   |-- train_ppo.py            PPO training script
-|   |-- evaluate.py             Optional evaluation or rollout script
-|   |-- callbacks.py            Logging and diagnostics
-|
-|-- configs
-|   |-- ppo_config.yaml         PPO hyperparameters
-|
-|-- requirements.txt
-|-- README.txt
-|-- LICENSE
-
-Note: File names may vary slightly depending on refactoring, but the logical structure remains consistent.
-
-------------------------------------------------------------------
-
 Environment Overview
 
 Observation Space
@@ -154,5 +124,6 @@ Future Work
 - Explicit opponent modelling
 - Curriculum learning and reward shaping
 - Comparative studies across economic games
+
 
 
